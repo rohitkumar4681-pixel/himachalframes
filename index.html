@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Himachal Frames</title>
+<meta name="claude:search" content="A mobile booking app for a Himachal Pradesh photography brand. Clients browse shoot packages with prices, build a quote with add-ons, pick a date and golden-hour slot, and send the booking over WhatsApp. It also has a referral offer, a free location guide sign-up, and an owner panel that lists leads and blocks booked slots. Looks like a native phone app with a bottom tab bar and a mountain illustration.">
+<meta name="theme-color" content="#12352b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Himachal Frames">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%2312352b%27/%3E%3Cpath d=%27M7 23l6-9 4 5 3-4 5 8z%27 fill=%27%23f4f7f6%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f7f5,#0d1513);--card:light-dark(#fff,#15211e);--ink:light-dark(#13201c,#e9efec);--mute:light-dark(#5b6b66,#9fb0aa);--line:light-dark(#dfe5e2,#253430);--pine:#12352b;--pine2:#1d4c3e;--red:#b3202a;--snow:#f4f7f6;--gold:#e8b04b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.1;margin:0}
+h2{font-size:24px;margin-bottom:6px}
+button,input,select,textarea{font:inherit;font-size:16px}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:14px;border:0;background:var(--red);color:#fff;font-weight:600;text-decoration:none}
+.btn.alt{background:transparent;color:inherit;border:1.5px solid currentColor}
+.muted{color:var(--mute)}.small{font-size:13px}
+.view{display:none}.view.on{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--pine);color:var(--snow)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Sora;font-weight:700;font-size:18px}
+.logo svg{width:28px;height:28px}
+.hero{position:relative;padding:8px 0 0}
+.hero h1{font-size:clamp(32px,8vw,48px);max-width:12ch}
+.hero p{max-width:34ch;opacity:.88;margin:12px 0 18px}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:2}
+.hero .cta .alt{color:var(--snow)}
+.mtn{display:block;width:100%;height:auto;margin-top:-30px}
+.offer{background:var(--red);color:#fff;padding:12px 16px;border-radius:16px;margin:-26px 16px 0;position:relative;display:flex;gap:12px;align-items:center;justify-content:space-between;max-width:688px}
+@media(min-width:720px){.offer{margin:-26px auto 0}}
+.offer b{font-family:Sora}
+.offer button{background:#fff;color:var(--red);border:0;border-radius:10px;min-height:44px;padding:0 14px;font-weight:600;flex:none}
+</style>
+<header class="top">
+  <div class="wrap bar">
+    <div class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 8V3h5M24 3h5v5M29 24v5h-5M8 29H3v-5" fill="none" stroke="#e8b04b" stroke-width="2.4"/><path d="M7 23l6-9 4 5 3-4 5 8z" fill="#f4f7f6"/></svg>Himachal Frames</div>
+    <a class="small" style="color:var(--snow);opacity:.85" href="https://www.instagram.com/himachalframefilms/">@himachalframefilms</a>
+  </div>
+</header>
+
+<section class="view on" id="v-home">
+  <div class="top hero">
+    <div class="wrap">
+      <h1>Your story, framed by the hills</h1>
+      <p>Weddings, pre-wedding, family and studio shoots from Ghumarwin, across Bilaspur, Hamirpur and Mandi. Pick a package, see the price, book your slot.</p>
+      <div class="cta"><button class="btn" data-go="book">Book a slot</button><button class="btn alt" data-go="packages">See prices</button></div>
+    </div>
+    <svg class="mtn" viewBox="0 0 400 150" preserveAspectRatio="none" aria-hidden="true">
+      <circle cx="300" cy="62" r="22" fill="#e8b04b" opacity=".9"/>
+      <path d="M0 110 60 52l30 26 50-58 58 62 40-30 70 54 40-28 52 40V150H0z" fill="#1d4c3e"/>
+      <path d="M140 20l-16 19 10-3 6 8 7-10 9 4z" fill="#f4f7f6"/><path d="M60 52l-12 12 8-2 6 6 6-8z" fill="#f4f7f6"/>
+      <path d="M0 128l50-22 40 14 60-30 60 26 50-16 60 22 80-18V150H0z" fill="#0d1513" opacity=".55"/>
+      <g fill="#0b231c"><path d="M30 150l10-30 10 30z"/><path d="M48 150l8-22 8 22z"/><path d="M330 150l10-32 10 32z"/><path d="M350 150l7-20 7 20z"/><path d="M370 150l9-26 9 26z"/></g>
+    </svg>
+  </div>
+  <div class="offer"><div><b>Wedding season 2027</b><div class="small">Book a wedding before 31 Jan, get drone shots free.</div></div><button data-pick="wedding">Book it</button></div>
+
+<style>
+.sec{padding:28px 0 4px}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.why div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 12px}
+.why b{display:block;font-family:Sora;font-size:22px;color:var(--red)}
+.spots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 0 6px}
+.spot{flex:0 0 72%;max-width:260px;scroll-snap-align:start;border-radius:18px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.spot svg{display:block;width:100%;height:110px}
+.spot div{padding:10px 12px}
+.spot b{font-family:Sora}
+.guide{background:var(--pine);color:var(--snow);border-radius:20px;padding:20px;margin-top:22px}
+.guide form{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.guide input{flex:1 1 180px;min-height:48px;border-radius:12px;border:0;padding:0 14px}
+.ig{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:22px;padding:16px;border-radius:20px;background:var(--card);border:1px solid var(--line);color:inherit;text-decoration:none}.ig b{display:block;font-family:Sora}
+.ref{border:2px dashed var(--red);border-radius:20px;padding:18px;margin-top:18px}
+.code{font-family:Sora;font-size:22px;letter-spacing:.04em;color:var(--red)}
+</style>
+  <div class="wrap">
+    <div class="sec">
+      <h2>Why book with us</h2>
+      <p class="muted" style="margin:0">Locals who know where the light falls, and when.</p>
+      <div class="why">
+        <div><b>Local</b><span class="small">Ghumarwin studio, all of Bilaspur covered</span></div>
+        <div><b>Photo + video</b><span class="small">Drone, reels and albums in-house</span></div>
+        <div><b>7 days</b><span class="small">Edited photos delivered</span></div>
+      </div>
+    </div>
+    <div class="sec">
+      <h2>Where we shoot</h2>
+      <div class="spots" id="spots"></div>
+    </div>
+    <a class="ig" href="https://www.instagram.com/himachalframefilms/"><span><b>See our latest work</b><span class="small">Weddings, films and reels on Instagram</span></span><span class="small">@himachalframefilms →</span></a>
+    <div class="guide">
+      <h3>Free: 12 best photo spots around Bilaspur</h3>
+      <p class="small" style="opacity:.85;margin:6px 0 0">Get our location guide with best months and golden-hour times on WhatsApp.</p>
+      <form id="gform"><input id="g-phone" type="tel" inputmode="tel" placeholder="Your WhatsApp number" aria-label="WhatsApp number" required><button class="btn">Send me the guide</button></form>
+      <p class="small" id="gmsg" style="margin:8px 0 0"></p>
+    </div>
+    <div class="ref">
+      <h3>Refer a friend, both save ₹500</h3>
+      <p class="small muted" style="margin:6px 0 10px">Share your code. When your friend books any package over ₹4,999, you both get ₹500 off.</p>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span class="code" id="mycode">HF-----</span><button class="btn alt" id="share">Copy share message</button></div>
+      <p class="small muted" id="sharemsg" style="margin:6px 0 0"></p>
+    </div>
+  </div>
+</section>
+
+<style>
+.pk{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-top:12px;display:grid;grid-template-columns:1fr auto;gap:4px 12px}
+.pk h3{font-size:18px}
+.pk .price{font-family:Sora;font-weight:700;font-size:20px;text-align:right}
+.pk ul{grid-column:1/-1;margin:6px 0 4px;padding-left:18px;font-size:14px;color:var(--mute)}
+.pk button{grid-column:1/-1;justify-self:start;min-height:44px}
+.tag{display:inline-block;font-size:12px;font-weight:600;background:var(--gold);color:#3a2a06;border-radius:8px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.note{font-size:13px;color:var(--mute);margin:14px 0}
+</style>
+<section class="view" id="v-packages">
+  <div class="wrap sec">
+    <h2>Packages &amp; prices</h2>
+    <p class="muted" style="margin:0">All prices in rupees. Pick one to build your quote.</p>
+    <div id="pklist"></div>
+    <p class="note">Final price is confirmed on WhatsApp after we hear your needs. Travel outside Ghumarwin is charged as shown.</p>
+  </div>
+</section>
+
+<style>
+.step{font-family:Sora;font-size:15px;margin:22px 0 10px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+.chip{flex:none;scroll-snap-align:start;min-height:44px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:8px 12px;text-align:center}
+.chip.day{width:62px;line-height:1.2}
+.chip.day b{display:block;font-family:Sora;font-size:20px}
+.chip[aria-pressed=true]{background:var(--pine);border-color:var(--pine);color:var(--snow)}
+.chip:disabled{opacity:.4;text-decoration:line-through;cursor:not-allowed}
+.slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.slots .chip{text-align:left;padding:10px 12px}
+.addon{display:flex;align-items:center;gap:10px;min-height:48px;border-bottom:1px solid var(--line)}
+.addon input{width:22px;height:22px;accent-color:var(--red)}
+.addon span{flex:1}
+select,.f input,.f textarea{width:100%;min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:10px 12px}
+.f{display:grid;gap:10px}
+.f label{font-size:14px;font-weight:600;display:grid;gap:4px}
+.sum{background:var(--pine);color:var(--snow);border-radius:20px;padding:18px;margin:22px 0}
+.sum .row{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:3px 0}
+.sum .tot{font-family:Sora;font-size:26px;border-top:1px solid #ffffff33;margin-top:8px;padding-top:8px}
+.sum .btn{width:100%;margin-top:14px;background:#25d366;color:#08311a}
+.err{color:var(--red);font-size:14px;font-weight:600}
+</style>
+<section class="view" id="v-book">
+  <div class="wrap sec">
+    <h2>Book your shoot</h2>
+    <p class="muted" style="margin:0">Four quick steps. We confirm on WhatsApp within a few hours.</p>
+
+    <div class="step">1. Package</div>
+    <select id="b-pkg" aria-label="Package"></select>
+
+    <div class="step">2. Date</div>
+    <div class="chips" id="days"></div>
+
+    <div class="step">3. Time slot</div>
+    <div class="slots" id="slots"></div>
+
+    <div class="step">4. Add-ons</div>
+    <div id="addons"></div>
+
+    <div class="step">Your details</div>
+    <form class="f" id="bform">
+      <label>Name<input id="b-name" autocomplete="name" required></label>
+      <label>WhatsApp number<input id="b-phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+      <label>Shoot location<select id="b-loc"></select></label>
+      <label>Referral or offer code (optional)<input id="b-code" placeholder="e.g. HF-AB12"></label>
+      <label>Anything we should know?<textarea id="b-notes" rows="3" placeholder="Occasion, number of people, outfit changes…"></textarea></label>
+    </form>
+
+    <div class="sum" id="sum"></div>
+  </div>
+</section>
+
+<style>
+.bk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:10px}
+.bk b{font-family:Sora}
+.stat{display:inline-block;font-size:12px;font-weight:600;border-radius:8px;padding:2px 8px;background:var(--line)}
+.stat.new{background:var(--gold);color:#3a2a06}.stat.booked{background:#25d366;color:#08311a}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.kpis div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px}
+.kpis b{display:block;font-family:Sora;font-size:24px}
+.row2{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.row2 button,.row2 a{min-height:44px;font-size:14px;padding:0 12px}
+</style>
+<section class="view" id="v-me">
+  <div class="wrap sec">
+    <h2>My bookings</h2>
+    <div id="mine"><p class="muted">No bookings yet on this phone.</p></div>
+
+    <div id="owner" hidden>
+      <h2 style="margin-top:32px">Owner panel</h2>
+      <p class="muted small" style="margin:0">Visible only to you. Public visitors book through WhatsApp, so check WhatsApp for every new request. Leads you add here stay with you.</p>
+      <div class="f" style="margin-top:12px">
+        <label>Your WhatsApp number (with country code)<input id="o-wa" type="tel" inputmode="tel" placeholder="919876543210"></label>
+        <button class="btn" id="o-save" type="button">Save number</button>
+        <p class="small muted" id="o-msg" style="margin:0"></p>
+      </div>
+      <div class="kpis" id="kpis"></div>
+      <div class="row2"><button class="btn alt" id="o-csv">Copy leads as CSV</button></div>
+      <div id="leads"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+nav.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding-bottom:env(safe-area-inset-bottom);z-index:10}
+nav.tabs button{background:none;border:0;color:var(--mute);min-height:62px;display:grid;place-items:center;gap:2px;font-size:12px;font-weight:600}
+nav.tabs svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2}
+nav.tabs button[aria-current=page]{color:var(--red)}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw}
+.toast.on{opacity:1}
+</style>
+<nav class="tabs" aria-label="Main">
+  <button data-go="home"><svg viewBox="0 0 24 24"><path d="M3 20l6-9 4 5 3-4 5 8z"/></svg>Home</button>
+  <button data-go="packages"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg>Prices</button>
+  <button data-go="book"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Book</button>
+  <button data-go="me"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>My</button>
+</nav>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+/* ===== Owner: edit these ===== */
+let WA = "917018010599"; // your WhatsApp number; can also be saved from the Owner panel
+const PKGS = [
+  {id:"studio",name:"Studio Portrait",price:999,dur:"30 min",inc:["In-studio at Ghumarwin","10 edited photos","2 prints included"]},
+  {id:"portrait",name:"Outdoor Portrait",price:2499,dur:"1 hour",inc:["1 location near Ghumarwin","30 edited photos","1 short reel"]},
+  {id:"family",name:"Birthday & Family",price:4999,dur:"3 hours",tag:"Popular",inc:["Birthday, anniversary or family function","Unlimited candid clicks, 80 edited","Highlight reel"]},
+  {id:"couple",name:"Pre-Wedding Shoot",price:14999,dur:"1 day",tag:"Most booked",inc:["Gobind Sagar, Bandla or your pick","100 edited photos","1-minute cinematic film"]},
+  {id:"brand",name:"Shop & Business Shoot",price:5999,dur:"Half day",inc:["Shops, hotels, restaurants","40 photos + 2 reels","Ready for Instagram and Google listing"]},
+  {id:"wedding",name:"Wedding Photo + Video",price:22000,dur:"Per day",inc:["Photographer + videographer","Full function coverage","Highlights film + album design"]},
+  {id:"wedding2",name:"Full Wedding (2 days)",price:55000,dur:"2 days",tag:"Best value",inc:["Haldi/mehndi + wedding day","Candid + traditional + cinematic","Drone, highlights film, 40-page album"]}
+];
+const ADDONS = [{id:"drone",name:"Drone shots",price:3000},{id:"reel",name:"Extra edited reel",price:1000},{id:"hour",name:"Extra hour",price:1000},{id:"album",name:"Printed album (30 pages)",price:6000},{id:"live",name:"Live streaming",price:5000}];
+const LOCS = [{n:"Ghumarwin",t:0},{n:"Bilaspur town",t:500},{n:"Barsar / Deotsidh",t:600},{n:"Hamirpur",t:700},{n:"Naina Devi",t:1000},{n:"Sundernagar / Mandi",t:1200},{n:"Other (we'll quote)",t:0}];
+const SLOTS = [{id:"sunrise",n:"Sunrise",t:"6:30 – 8:30 am"},{id:"morning",n:"Morning",t:"10 am – 12 pm"},{id:"afternoon",n:"Afternoon",t:"1 – 3 pm"},{id:"golden",n:"Golden hour",t:"4 – 6 pm"}];
+const SPOTS = [["Gobind Sagar Lake","Blue water, sunset couple shots","#2f5f7a","#e8b04b"],["Bandla Hill","Paragliding ridge over Bilaspur","#3b5a48","#f0c27a"],["Kandrour Bridge","Tall bridge over the Satluj","#4a5d6b","#f4d06f"],["Bhakra Dam","Huge dam views, wide frames","#355b6e","#ffffff"],["Seer Khad, Ghumarwin","River bank close to town","#24473a","#d98f4e"]];
+/* ============================= */
+
+const $ = s=>document.querySelector(s), $$ = s=>[...document.querySelectorAll(s)];
+const esc = s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const inr = n=>"₹"+Math.round(n).toLocaleString("en-IN");
+const ls = {get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const ymd = d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const toast = m=>{const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("on"),2600)};
+
+let S = {view:"home",pkg:"couple",date:"",slot:"",addons:[],f:{}};
+let blocked = {}; // "YYYY-MM-DD|slot" -> true
+let db = null, leads = [];
+
+let code = ls.get("hf_code","");
+if(!code){code="HF-"+Math.random().toString(36).slice(2,6).toUpperCase();ls.set("hf_code",code)}
+$("#mycode").textContent = code;
+
+function go(v){
+  if(!["home","packages","book","me"].includes(v)) v="home";
+  S.view=v;
+  $$(".view").forEach(x=>x.classList.toggle("on",x.id==="v-"+v));
+  $$("nav.tabs button").forEach(b=>b.dataset.go===v?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
+  if(location.hash!=="#"+v) history.replaceState(null,"","#"+v);
+  scrollTo(0,0);
+}
+
+function spots(){
+  $("#spots").innerHTML = SPOTS.map(([n,d,c,s])=>`<div class="spot"><svg viewBox="0 0 200 110" preserveAspectRatio="none" aria-hidden="true"><rect width="200" height="110" fill="${c}"/><circle cx="150" cy="34" r="14" fill="${s}" opacity=".85"/><path d="M0 80 40 40l25 22 35-38 40 44 25-18 35 30v30H0z" fill="#0b231c" opacity=".55"/><path d="M0 110 0 92l30-10 40 12 50-14 40 10 40-8v28z" fill="#0b231c"/></svg><div><b>${n}</b><div class="small muted">${d}</div></div></div>`).join("");
+}
+
+function pkgList(){
+  $("#pklist").innerHTML = PKGS.map(p=>`<div class="pk"><h3>${p.name}${p.tag?`<span class="tag">${p.tag}</span>`:""}</h3><div class="price">${inr(p.price)}</div><div class="small muted">${p.dur}</div><div></div><ul>${p.inc.map(i=>`<li>${i}</li>`).join("")}</ul><button class="btn" data-pick="${p.id}">Book this</button></div>`).join("");
+  $("#b-pkg").innerHTML = PKGS.map(p=>`<option value="${p.id}">${p.name} – ${inr(p.price)}</option>`).join("");
+  $("#b-loc").innerHTML = LOCS.map((l,i)=>`<option value="${i}">${l.n}${l.t?` (+${inr(l.t)} travel)`:""}</option>`).join("");
+  $("#addons").innerHTML = ADDONS.map(a=>`<label class="addon"><input type="checkbox" id="a-${a.id}" value="${a.id}"><span>${a.name}</span><b>+${inr(a.price)}</b></label>`).join("");
+}
+
+function days(){
+  const out=[], d=new Date(); d.setHours(0,0,0,0);
+  for(let i=1;i<=45;i++){const x=new Date(d);x.setDate(d.getDate()+i);out.push(x)}
+  if(!S.date) S.date = ymd(out[0]);
+  $("#days").innerHTML = out.map(x=>{const k=ymd(x);const full=SLOTS.every(s=>blocked[k+"|"+s.id]);return `<button class="chip day" data-day="${k}" aria-pressed="${k===S.date}" ${full?"disabled":""}>${x.toLocaleDateString("en-IN",{weekday:"short"})}<b>${x.getDate()}</b>${x.toLocaleDateString("en-IN",{month:"short"})}</button>`}).join("");
+}
+function slots(){
+  $("#slots").innerHTML = SLOTS.map(s=>{const off=blocked[S.date+"|"+s.id];if(off&&S.slot===s.id)S.slot="";return `<button class="chip" data-slot="${s.id}" aria-pressed="${S.slot===s.id}" ${off?"disabled":""}><b>${s.n}</b><div class="small">${off?"Booked":s.t}</div></button>`}).join("");
+}
+
+function quote(){
+  const p=PKGS.find(x=>x.id===S.pkg)||PKGS[0];
+  const loc=LOCS[+($("#b-loc").value||0)];
+  const ad=ADDONS.filter(a=>S.addons.includes(a.id));
+  const c=($("#b-code").value||"").trim().toUpperCase();
+  const ref = /^HF-[A-Z0-9]{4}$/.test(c) && c!==code && p.price>=4999 ? 500 : 0;
+  const total = p.price + ad.reduce((s,a)=>s+a.price,0) + loc.t - ref;
+  return {p,loc,ad,ref,total,adv:Math.round(total*0.3/100)*100};
+}
+function summary(){
+  const q=quote(), sl=SLOTS.find(s=>s.id===S.slot);
+  const dt = S.date ? new Date(S.date+"T00:00").toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short"}) : "–";
+  $("#sum").innerHTML = `<div class="row"><span>${q.p.name}</span><span>${inr(q.p.price)}</span></div>`+
+    q.ad.map(a=>`<div class="row"><span>${a.name}</span><span>+${inr(a.price)}</span></div>`).join("")+
+    (q.loc.t?`<div class="row"><span>Travel to ${q.loc.n}</span><span>+${inr(q.loc.t)}</span></div>`:"")+
+    (q.ref?`<div class="row"><span>Referral discount</span><span>−${inr(q.ref)}</span></div>`:"")+
+    `<div class="row"><span>${dt}</span><span>${sl?sl.n+" · "+sl.t:"Pick a slot"}</span></div>`+
+    `<div class="row tot"><span>Total</span><span>${inr(q.total)}</span></div>`+
+    `<div class="row small" style="opacity:.8"><span>Advance to confirm (30%)</span><span>${inr(q.adv)}</span></div>`+
+    `<p class="err" id="berr" style="color:#ffb3b3;margin:8px 0 0"></p>`+
+    `<button class="btn" id="send">Send booking on WhatsApp</button>`+
+    `<p class="small" style="opacity:.75;margin:10px 0 0">Your slot is held once we confirm and the advance is paid. Advance is adjustable against the final bill.</p>`;
+}
+
+function pick(id){S.pkg=id;$("#b-pkg").value=id;summary();go("book")}
+
+function waLink(msg){const n=(WA||"").replace(/\D/g,"");return "https://wa.me/"+(n.length>=10&&!/X/.test(WA)?n:"")+"?text="+encodeURIComponent(msg)}
+
+async function saveLead(lead){
+  if(!db) return false;
+  try{await db.collection("leads").doc(lead.id).set(lead);return true}catch{return false}
+}
+
+async function send(){
+  const name=$("#b-name").value.trim(), phone=$("#b-phone").value.trim();
+  const err=$("#berr");
+  if(!S.slot){err.textContent="Pick a time slot first.";return}
+  if(!name||phone.replace(/\D/g,"").length<10){err.textContent="Add your name and a 10-digit WhatsApp number.";$("#b-name").focus();return}
+  err.textContent="";
+  const q=quote(), sl=SLOTS.find(s=>s.id===S.slot);
+  const lead={id:"b"+Date.now().toString(36),type:"booking",name,phone,pkg:q.p.name,date:S.date,slot:S.slot,loc:q.loc.n,addons:q.ad.map(a=>a.name).join(", "),code:($("#b-code").value||"").trim(),notes:$("#b-notes").value.trim(),total:q.total,status:"new",at:new Date().toISOString(),ref:code};
+  const msg=`Hi Himachal Frames! I'd like to book:\n• ${q.p.name}\n• ${new Date(S.date+"T00:00").toDateString()}, ${sl.n} (${sl.t})\n• Location: ${q.loc.n}${q.ad.length?"\n• Add-ons: "+lead.addons:""}${lead.code?"\n• Code: "+lead.code:""}\n• Quoted total: ${inr(q.total)}\n\nName: ${name}\nPhone: ${phone}${lead.notes?"\nNotes: "+lead.notes:""}`;
+  const mine=ls.get("hf_mine",[]);mine.unshift(lead);ls.set("hf_mine",mine);
+  saveLead(lead);
+  const a=document.createElement("a");a.href=waLink(msg);a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();
+  toast("Opening WhatsApp to send your request…");
+  ["b-notes","b-code"].forEach(i=>$("#"+i).value="");
+  renderMine();
+}
+
+function renderMine(){
+  const mine=ls.get("hf_mine",[]);
+  if(!mine.length) return;
+  $("#mine").innerHTML = mine.map(m=>`<div class="bk"><b>${esc(m.pkg)}</b> <span class="stat">Requested</span><div class="small muted">${esc(m.date)} · ${esc((SLOTS.find(s=>s.id===m.slot)||{}).n)} · ${esc(m.loc)} · ${inr(m.total)}</div></div>`).join("") + `<p class="small muted">We confirm every request on WhatsApp. Not heard back in 4 hours? Message us again.</p>`;
+}
+
+/* owner */
+function renderOwner(){
+  const n=leads.length, nw=leads.filter(l=>l.status==="new").length, bk=leads.filter(l=>l.status==="booked");
+  $("#kpis").innerHTML=`<div><b>${n}</b><span class="small muted">Leads</span></div><div><b>${nw}</b><span class="small muted">To call</span></div><div><b>${inr(bk.reduce((s,l)=>s+(+l.total||0),0))}</b><span class="small muted">Booked value</span></div>`;
+  $("#leads").innerHTML = leads.length ? leads.map(l=>{
+    const ph=String(l.phone||"").replace(/\D/g,"");const wa="https://wa.me/"+(ph.length===10?"91"+ph:ph);
+    return `<div class="bk"><b>${esc(l.name||"Guide sign-up")}</b> <span class="stat ${esc(l.status)}">${esc(l.status)}</span>
+    <div class="small muted">${esc(l.type==="guide"?"Wants location guide":l.pkg+" · "+l.date+" · "+((SLOTS.find(s=>s.id===l.slot)||{}).n||"")+" · "+l.loc+" · "+inr(l.total||0))}</div>
+    <div class="small">${esc(l.phone)}${l.code?" · code "+esc(l.code):""}${l.notes?" · "+esc(l.notes):""}</div>
+    <div class="row2"><a class="btn alt" href="${esc(wa)}" target="_blank" rel="noopener">WhatsApp</a>
+    <button class="btn alt" data-st="contacted" data-id="${esc(l.id)}">Contacted</button>
+    ${l.type==="booking"?`<button class="btn" data-st="booked" data-id="${esc(l.id)}">Mark booked</button>`:""}</div></div>`}).join("") : `<p class="muted">No leads yet. Share the app link in your Instagram bio and stories.</p>`;
+}
+async function setStatus(id,st){
+  const l=leads.find(x=>x.id===id); if(!l||!db) return;
+  try{
+    await db.collection("leads").doc(id).update({status:st});
+    if(st==="booked"&&l.slot) await db.collection("slots").doc(l.date+"_"+l.slot).set({date:l.date,slot:l.slot,by:l.id});
+    toast(st==="booked"?"Booked. Slot is now closed for others.":"Marked contacted");
+  }catch{toast("Couldn't save. Try again.")}
+}
+
+/* events */
+document.addEventListener("click",e=>{
+  const g=e.target.closest("[data-go]"); if(g){go(g.dataset.go);return}
+  const p=e.target.closest("[data-pick]"); if(p){pick(p.dataset.pick);return}
+  const d=e.target.closest("[data-day]"); if(d){S.date=d.dataset.day;days();slots();summary();return}
+  const s=e.target.closest("[data-slot]"); if(s){S.slot=s.dataset.slot;slots();summary();return}
+  if(e.target.closest("#send")){send();return}
+  const st=e.target.closest("[data-st]"); if(st){setStatus(st.dataset.id,st.dataset.st);return}
+});
+document.addEventListener("change",e=>{
+  if(e.target.id==="b-pkg"){S.pkg=e.target.value;summary()}
+  if(e.target.id==="b-loc")summary();
+  if(e.target.closest("#addons")){S.addons=$$("#addons input:checked").map(i=>i.value);summary()}
+});
+$("#b-code").addEventListener("input",summary);
+$("#gform").addEventListener("submit",async e=>{
+  e.preventDefault();const ph=$("#g-phone").value.trim();
+  if(ph.replace(/\D/g,"").length<10){$("#gmsg").textContent="Please enter a 10-digit number.";return}
+  await saveLead({id:"g"+Date.now().toString(36),type:"guide",name:"",phone:ph,status:"new",at:new Date().toISOString()});
+  const a=document.createElement("a");a.href=waLink("Hi Himachal Frames! Please send me your free guide to Himachal photo spots. My number: "+ph);a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();
+  $("#gmsg").textContent="Thanks! Send the WhatsApp message that opened and we'll reply with the guide.";$("#g-phone").value="";
+});
+$("#share").addEventListener("click",async()=>{
+  const m=`I'm booking my shoot with Himachal Frames 📸 Use my code ${code} and we both get ₹500 off. Book here: ${location.href.split("#")[0]} · Insta: @himachalframefilms`;
+  try{await navigator.clipboard.writeText(m);$("#sharemsg").textContent="Copied. Paste it in WhatsApp or your Instagram story."}catch{$("#sharemsg").textContent=m}
+});
+$("#o-save").addEventListener("click",async()=>{
+  const v=$("#o-wa").value.replace(/\D/g,""); if(v.length<10){$("#o-msg").textContent="Enter full number with country code, e.g. 919876543210";return}
+  try{await db.collection("config").doc("main").set({wa:v});WA=v;$("#o-msg").textContent="Saved. All bookings now go to this number."}catch{$("#o-msg").textContent="Couldn't save."}
+});
+$("#o-csv").addEventListener("click",async()=>{
+  const cols=["at","type","name","phone","pkg","date","slot","loc","addons","code","total","status","notes"];
+  const csv=[cols.join(",")].concat(leads.map(l=>cols.map(c=>'"'+String(l[c]??"").replace(/"/g,'""')+'"').join(","))).join("\n");
+  try{await navigator.clipboard.writeText(csv);toast("Leads copied. Paste into Sheets.")}catch{toast("Copy blocked by browser")}
+});
+addEventListener("hashchange",()=>go(location.hash.slice(1)));
+addEventListener("claude:export",e=>e.detail.setRows("#pklist",PKGS.map(p=>({Package:p.name,Price:inr(p.price),Duration:p.dur,Includes:p.inc.join("; ")}))));
+
+/* boot */
+function start(data){
+  if(data&&data.S) S=Object.assign(S,data.S);
+  spots();pkgList();renderMine();
+  $("#b-pkg").value=S.pkg;
+  if(data&&data.f) for(const [k,v] of Object.entries(data.f)){const el=$("#"+k);if(el)el.value=v}
+  S.addons.forEach(a=>{const i=$("#a-"+a);if(i)i.checked=true});
+  days();slots();summary();
+  go(location.hash.slice(1)||S.view);
+}
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({S,f:Object.fromEntries(["b-name","b-phone","b-loc","b-code","b-notes"].map(i=>[i,$("#"+i).value]))}));
+hot?.ready?hot.ready(start):start(hot?.data??{});
+
+/* shared data, when available */
+(async()=>{
+  try{
+    db = await window.claude?.use?.("db"); if(!db) return;
+    db.collection("slots").onSnapshot(s=>{blocked={};s.docs.forEach(d=>{const x=d.data();blocked[x.date+"|"+x.slot]=true});days();slots();summary()},()=>{});
+    db.doc("config/main").onSnapshot(s=>{if(s.exists&&s.data().wa){WA=s.data().wa;$("#o-wa").value=WA}},()=>{});
+    db.collection("leads").onSnapshot(s=>{
+      leads=s.docs.map(d=>d.data()).sort((a,b)=>String(b.at).localeCompare(String(a.at)));
+      $("#owner").hidden=false;renderOwner();
+    },()=>{$("#owner").hidden=true});
+  }catch{}
+})();
+}
+</script>
+</body>
+</html>
